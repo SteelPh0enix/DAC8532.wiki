@@ -44,7 +44,7 @@ This library allows to easely use [DAC8532](#classDAC8532). I/O is based on BCM2
 `public void `[`write_voltage`](#classDAC8532_1ac779cbdaf30f3267f8aefde414185774)`(`[`Channel`](#classDAC8532_1a9247eea0fc5348cf9f1d70e826882253)` channel,double voltage)` | Set voltage on selected channel. Ensure that channel is not in power down mode if you want to see results.
 `public `[`ChannelInfo`](#structDAC8532_1_1ChannelInfo)` `[`get_channel_info`](#classDAC8532_1a92e0ee19917c35eee75e6fab5560ea4d)`(`[`Channel`](#classDAC8532_1a9247eea0fc5348cf9f1d70e826882253)` channel) const` | Gets information about channel.
 `public void `[`set_power_down_mode`](#classDAC8532_1af1e2cc8dc03b3ea2662e261660076384)`(`[`Channel`](#classDAC8532_1a9247eea0fc5348cf9f1d70e826882253)` channel,`[`PowerDownMode`](#classDAC8532_1a9ac110d04f053af183a16a2b6a676f9f)` power_down_mode)` | Sets power down mode for channel.
-`enum `[`Channel`](#classDAC8532_1a9247eea0fc5348cf9f1d70e826882253) | Enumeration for channel used. AB is for both channels.
+`enum `[`Channel`](#classDAC8532_1a9247eea0fc5348cf9f1d70e826882253) | Enumeration for channel used.
 `enum `[`PowerDownMode`](#classDAC8532_1a9ac110d04f053af183a16a2b6a676f9f) | Enumeration for setting power mode.
 
 ## Members
@@ -114,7 +114,7 @@ Sets power down mode for channel.
 A            | Channel A
 B            | Channel B
 
-Enumeration for channel used. AB is for both channels.
+Enumeration for channel used.
 
 #### `enum `[`PowerDownMode`](#classDAC8532_1a9ac110d04f053af183a16a2b6a676f9f) {#classDAC8532_1a9ac110d04f053af183a16a2b6a676f9f}
 
